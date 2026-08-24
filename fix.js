@@ -1,0 +1,1 @@
+﻿const fs = require('fs'); let content = fs.readFileSync('src/pages/Plans.jsx', 'utf8'); content = content.replace(/d\{/g, '$' + '{').replace(/\\\\\;/g, '\'); fs.writeFileSync('src/pages/Plans.jsx', content);
